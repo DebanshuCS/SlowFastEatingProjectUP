@@ -1,0 +1,105 @@
+ema,questionID,timestamp,question,value
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,hungerEMA,2019-07-09 16:25:43 +0000,How hungry are you?,94
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,desireEMA,2019-07-09 16:25:45 +0000,How strong is your desire for eating your favorite food right now?,100
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,fullnessEMA,2019-07-09 16:26:00 +0000,How full do you feel right now?,9
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,sickEMA,2019-07-09 16:26:14 +0000,How sick do you feel?,0
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,pleasantEMA,2019-07-09 16:26:18 +0000,How pleasant would you find eating another mouthful of this food?,50
+0xa01862452f28ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p1>,enoughEMA,2019-07-09 16:26:21 +0000,How strongly do you feel that you have had enough to consume?,50
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,hungerEMA,2019-07-09 16:34:30 +0000,How hungry are you?,80
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,desireEMA,2019-07-09 16:34:32 +0000,How strong is your desire for eating your favorite food right now?,100
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,fullnessEMA,2019-07-09 16:34:41 +0000,How full do you feel right now?,18
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,sickEMA,2019-07-09 16:34:43 +0000,How sick do you feel?,0
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,pleasantEMA,2019-07-09 16:34:52 +0000,How pleasant would you find eating another mouthful of this food?,83
+0xa01862452f24ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p2>,enoughEMA,2019-07-09 16:34:57 +0000,How strongly do you feel that you have had enough to consume?,0
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,hungerEMA,2019-07-09 16:39:26 +0000,How hungry are you?,64
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,desireEMA,2019-07-09 16:39:30 +0000,How strong is your desire for eating your favorite food right now?,88
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,fullnessEMA,2019-07-09 16:39:36 +0000,How full do you feel right now?,48
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,sickEMA,2019-07-09 16:39:38 +0000,How sick do you feel?,0
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,pleasantEMA,2019-07-09 16:39:43 +0000,How pleasant would you find eating another mouthful of this food?,66
+0xa01862452f20ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p3>,enoughEMA,2019-07-09 16:39:43 +0000,How strongly do you feel that you have had enough to consume?,24
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,hungerEMA,2019-07-09 16:44:23 +0000,How hungry are you?,48
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,desireEMA,2019-07-09 16:44:28 +0000,How strong is your desire for eating your favorite food right now?,60
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,fullnessEMA,2019-07-09 16:44:31 +0000,How full do you feel right now?,61
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,sickEMA,2019-07-09 16:44:33 +0000,How sick do you feel?,0
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,pleasantEMA,2019-07-09 16:44:36 +0000,How pleasant would you find eating another mouthful of this food?,50
+0xa01862452f3cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p4>,enoughEMA,2019-07-09 16:44:38 +0000,How strongly do you feel that you have had enough to consume?,54
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,hungerEMA,2019-07-09 16:49:20 +0000,How hungry are you?,12
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,desireEMA,2019-07-09 16:49:29 +0000,How strong is your desire for eating your favorite food right now?,31
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,fullnessEMA,2019-07-09 16:49:31 +0000,How full do you feel right now?,92
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,sickEMA,2019-07-09 16:49:36 +0000,How sick do you feel?,0
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,pleasantEMA,2019-07-09 16:49:40 +0000,How pleasant would you find eating another mouthful of this food?,15
+0xa01862452f38ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p5>,enoughEMA,2019-07-09 16:49:47 +0000,How strongly do you feel that you have had enough to consume?,96
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,hungerEMA,2019-07-09 16:54:24 +0000,How hungry are you?,4
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,desireEMA,2019-07-09 16:54:27 +0000,How strong is your desire for eating your favorite food right now?,22
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,fullnessEMA,2019-07-09 16:54:30 +0000,How full do you feel right now?,97
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,sickEMA,2019-07-09 16:54:32 +0000,How sick do you feel?,0
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,pleasantEMA,2019-07-09 16:54:34 +0000,How pleasant would you find eating another mouthful of this food?,0
+0xa01862452f34ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p6>,enoughEMA,2019-07-09 16:54:40 +0000,How strongly do you feel that you have had enough to consume?,100
+0xa01862452f30ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p7>,hungerEMA,2019-07-09 22:31:06 +0000,How hungry are you?,50
+0xa01862452f30ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p7>,desireEMA,2019-07-09 22:31:07 +0000,How strong is your desire for eating your favorite food right now?,50
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,hungerEMA,2019-07-11 16:07:12 +0000,How hungry are you?,89
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,desireEMA,2019-07-11 16:07:19 +0000,How strong is your desire for eating your favorite food right now?,73
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,fullnessEMA,2019-07-11 16:07:23 +0000,How full do you feel right now?,10
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,sickEMA,2019-07-11 16:07:26 +0000,How sick do you feel?,0
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,pleasantEMA,2019-07-11 16:07:26 +0000,How pleasant would you find eating another mouthful of this food?,50
+0xa01862452f0cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p8>,enoughEMA,2019-07-11 16:07:36 +0000,How strongly do you feel that you have had enough to consume?,50
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,hungerEMA,2019-07-11 16:11:54 +0000,How hungry are you?,89
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,desireEMA,2019-07-11 16:11:57 +0000,How strong is your desire for eating your favorite food right now?,73
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,fullnessEMA,2019-07-11 16:12:00 +0000,How full do you feel right now?,10
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,sickEMA,2019-07-11 16:12:02 +0000,How sick do you feel?,0
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,pleasantEMA,2019-07-11 16:12:06 +0000,How pleasant would you find eating another mouthful of this food?,86
+0xa01862452f08ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p9>,enoughEMA,2019-07-11 16:12:14 +0000,How strongly do you feel that you have had enough to consume?,10
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,hungerEMA,2019-07-11 16:16:49 +0000,How hungry are you?,78
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,desireEMA,2019-07-11 16:16:52 +0000,How strong is your desire for eating your favorite food right now?,73
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,fullnessEMA,2019-07-11 16:16:55 +0000,How full do you feel right now?,29
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,sickEMA,2019-07-11 16:17:01 +0000,How sick do you feel?,0
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,pleasantEMA,2019-07-11 16:17:03 +0000,How pleasant would you find eating another mouthful of this food?,86
+0xa01862452f04ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p10>,enoughEMA,2019-07-11 16:17:07 +0000,How strongly do you feel that you have had enough to consume?,10
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,hungerEMA,2019-07-11 16:21:51 +0000,How hungry are you?,50
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,desireEMA,2019-07-11 16:21:54 +0000,How strong is your desire for eating your favorite food right now?,52
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,fullnessEMA,2019-07-11 16:22:01 +0000,How full do you feel right now?,55
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,sickEMA,2019-07-11 16:22:04 +0000,How sick do you feel?,20
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,pleasantEMA,2019-07-11 16:22:14 +0000,How pleasant would you find eating another mouthful of this food?,61
+0xa01862452f00ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p11>,enoughEMA,2019-07-11 16:22:18 +0000,How strongly do you feel that you have had enough to consume?,53
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,hungerEMA,2019-07-11 16:26:51 +0000,How hungry are you?,30
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,desireEMA,2019-07-11 16:27:00 +0000,How strong is your desire for eating your favorite food right now?,52
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,fullnessEMA,2019-07-11 16:27:03 +0000,How full do you feel right now?,71
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,sickEMA,2019-07-11 16:27:10 +0000,How sick do you feel?,36
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,pleasantEMA,2019-07-11 16:27:14 +0000,How pleasant would you find eating another mouthful of this food?,61
+0xa01862452f1cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p12>,enoughEMA,2019-07-11 16:27:20 +0000,How strongly do you feel that you have had enough to consume?,67
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,hungerEMA,2019-07-11 16:31:56 +0000,How hungry are you?,14
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,desireEMA,2019-07-11 16:32:01 +0000,How strong is your desire for eating your favorite food right now?,39
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,fullnessEMA,2019-07-11 16:32:08 +0000,How full do you feel right now?,89
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,sickEMA,2019-07-11 16:32:11 +0000,How sick do you feel?,18
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,pleasantEMA,2019-07-11 16:32:17 +0000,How pleasant would you find eating another mouthful of this food?,39
+0xa01862452f18ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p13>,enoughEMA,2019-07-11 16:32:24 +0000,How strongly do you feel that you have had enough to consume?,85
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,hungerEMA,2019-07-11 16:36:57 +0000,How hungry are you?,4
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,desireEMA,2019-07-11 16:37:02 +0000,How strong is your desire for eating your favorite food right now?,22
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,fullnessEMA,2019-07-11 16:37:06 +0000,How full do you feel right now?,100
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,sickEMA,2019-07-11 16:37:15 +0000,How sick do you feel?,61
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,pleasantEMA,2019-07-11 16:37:21 +0000,How pleasant would you find eating another mouthful of this food?,23
+0xa01862452f14ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p14>,enoughEMA,2019-07-11 16:37:26 +0000,How strongly do you feel that you have had enough to consume?,100
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,hungerEMA,2019-07-12 15:51:22 +0000,How hungry are you?,100
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,desireEMA,2019-07-12 15:51:28 +0000,How strong is your desire for eating your favorite food right now?,50
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,fullnessEMA,2019-07-12 15:51:33 +0000,How full do you feel right now?,0
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,sickEMA,2019-07-12 15:51:38 +0000,How sick do you feel?,34
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,pleasantEMA,2019-07-12 15:51:44 +0000,How pleasant would you find eating another mouthful of this food?,50
+0xa01862452f10ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p15>,enoughEMA,2019-07-12 15:51:45 +0000,How strongly do you feel that you have had enough to consume?,50
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,hungerEMA,2019-07-12 15:56:18 +0000,How hungry are you?,35
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,desireEMA,2019-07-12 15:56:24 +0000,How strong is your desire for eating your favorite food right now?,0
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,fullnessEMA,2019-07-12 15:56:31 +0000,How full do you feel right now?,75
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,sickEMA,2019-07-12 15:56:36 +0000,How sick do you feel?,59
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,pleasantEMA,2019-07-12 15:56:46 +0000,How pleasant would you find eating another mouthful of this food?,93
+0xa01862452f6cce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p16>,enoughEMA,2019-07-12 15:56:56 +0000,How strongly do you feel that you have had enough to consume?,12
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,hungerEMA,2019-07-12 16:01:13 +0000,How hungry are you?,1
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,desireEMA,2019-07-12 16:01:15 +0000,How strong is your desire for eating your favorite food right now?,0
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,fullnessEMA,2019-07-12 16:01:23 +0000,How full do you feel right now?,94
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,sickEMA,2019-07-12 16:01:30 +0000,How sick do you feel?,86
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,pleasantEMA,2019-07-12 16:01:41 +0000,How pleasant would you find eating another mouthful of this food?,81
+0xa01862452f68ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p17>,enoughEMA,2019-07-12 16:01:52 +0000,How strongly do you feel that you have had enough to consume?,100
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,hungerEMA,2019-07-12 16:06:52 +0000,How hungry are you?,0
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,desireEMA,2019-07-12 16:07:02 +0000,How strong is your desire for eating your favorite food right now?,0
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,fullnessEMA,2019-07-12 16:07:05 +0000,How full do you feel right now?,100
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,sickEMA,2019-07-12 16:07:09 +0000,How sick do you feel?,85
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,pleasantEMA,2019-07-12 16:07:15 +0000,How pleasant would you find eating another mouthful of this food?,78
+0xa01862452f64ce77 <x-coredata://8ACB381D-7997-4828-8D90-47718E8B3ACC/EMAResponse/p18>,enoughEMA,2019-07-12 16:07:20 +0000,How strongly do you feel that you have had enough to consume?,100

@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+import sys
+import pandas as pd
+import numpy as np
+import csv
+import matplotlib.pyplot as plt
+import os
+
+
+
+def main():
+    """
+    Process the raw annotation data
+
+    Parameters:
+      Sys.argv[]: Str
+        Path of the raw annotation data
+
+    Output:
+      files:
+        ├── <Sys.argv[1]>_Dir/
+        ├──     eat_periods.csv : the overview of annotation data
+        ├──     labels_1s.csv : labels_food_1s.csv//One second labels for eat detection, in which 0 means Eating and 1 means No-Eating.
+        ├──     labels_chewnumber_1s.csv : One second labels for chewnumber detection, in which 0 means No-Eating and the other numbers mean chewnumber.
+        ├──     labels_food_1s.csv  : One second labels for food detection, in which 0 means No-Eating and the other numbers mean the food type.
+        ├──     labels_mouthful_1s.csv : One second labels for mouthful detection, in which 0 means No-Eating and 1 means Mouthful-start.
+      images:
+        the chart of mouthful rate changes
+        the chart of chew rate changes
+    """
+    if len(sys.argv) < 2:
+        print('Usage: ./test.py filename1.csv')
+        exit(1)
+
+    # storage the labels and chewtimes from rawlabels
+    eat_periods = []
+    with open(sys.argv[1], 'r') as f:
+        print('reading the file')
+        start_time = 0
+        end_time = 0
+        csvfile = list(csv.reader(f))
+        length = len(csvfile)
+        for index, row in enumerate(csvfile):
+            if (index > 0):
+                if index == 1:#if row[4] == '8':
+                    start_time = time2sec(row[1])  # the time of start three tap
+                if row[4] == '0' or row[4] =='10':
+                    newline = [time2sec(row[0]) - start_time, time2sec(row[1]) - start_time, int(row[3]), row[5], int(row[4])]
+                    eat_periods.append(newline)
+                if index == length-1:#if row[4] == '9':
+                    end_time = time2sec(row[0])  # the time of end three tap
+        labels = [1] * (end_time - start_time) # [1] means no eat
+        labels_food = [0] * (end_time - start_time) # 0 means no eat
+        labels_chewrate = [0] * (end_time - start_time) # 0 means no eat
+        labels_mouthfulStarttime = [0] * (end_time - start_time)
+        for segment in eat_periods:
+            if segment[4] == 0:
+                labels_mouthfulStarttime[segment[0]] = 1
+            for i in range(segment[0], segment[1]):
+                labels[i] = 0
+                labels_food[i] = ord(segment[3])-ord('A')+1
+                labels_chewrate[i] = segment[2]/(segment[1] - segment[0])
+    eat_periods = pd.DataFrame(eat_periods)
+    labels = pd.DataFrame(labels)
+    labels_food = pd.DataFrame(labels_food)
+    labels_chewrate = pd.DataFrame(labels_chewrate)
+    labels_mouthfulStarttime = pd.DataFrame(labels_mouthfulStarttime)
+    makeDir(sys.argv[1] + '_Dir')
+    eat_periods.to_csv(sys.argv[1] + '_Dir/' + 'eat_periods.csv', index=False, header=False)
+    # labels.to_csv(sys.argv[1] + '_Dir/' + 'labels_1s.csv', index=False, header=False)
+    labels_food.to_csv(sys.argv[1] + '_Dir/' + 'labels_1s.csv', index=False, header=False)
+    labels_chewrate.to_csv(sys.argv[1] + '_Dir/' + 'labels_chewnumber_1s.csv', index=False, header=False)
+    labels_mouthfulStarttime.to_csv(sys.argv[1] + '_Dir/' + 'labels_mouthful_1s.csv', index=False, header=False)
+    # plot the charts of mouthful rate changes and chew rate changes
+    # plot_mouthfulrate(eat_periods)
+    # plot_chewrate(eat_periods)
+
+# foodtype : defaulf is '0', means selecting all food.
+def plot_mouthfulrate(eat_periods, foodtype='0'):
+    window = 5 * 60
+    timeseries = monthful_convert(eat_periods, window, window // 2, foodtype)
+    x = []
+    y = []
+    for row in timeseries:
+        # x.append('['+str(row[0]*150)+':'+str(row[0]*150+300)+']')
+        x.append(row[0])
+        y.append(row[1])
+
+    plt.figure()
+    plt.plot(x, y)
+    plt.xlabel('window(duration: 300 seconds)')
+    plt.ylabel('mouthful times')
+    plt.title('MonthfulRate_with_Windows_of_300seconds')
+    plt.show()
+
+
+def plot_chewrate(eat_periods):
+    timeseries = chew_convert(eat_periods)
+    x = []
+    y = []
+    for row in timeseries:
+        x.append(row[0])
+        y.append(row[1])
+
+    plt.figure()
+    plt.plot(x, y)
+    plt.xlabel('seconds')
+    plt.ylabel('chew rate per second')
+    plt.title('ChewRatePerSecond')
+    plt.show()
+
+
+def monthful_convert(data, samples_per_window, samples_per_step, foodtype='0'):
+    length = data.at[len(data) - 1, 1]
+    start = 0
+    end = start + samples_per_window
+    raw = []
+    counter = 0
+    if foodtype != '0':
+        data = data.where(data[3] == foodtype).dropna()
+    while True:
+        raw.append([counter, 0])
+        counter += 1
+        start += samples_per_step
+        end = start + samples_per_window
+        if end - samples_per_step > length:
+            break
+    for index, row in data.iterrows():
+        if row.at[0] // samples_per_step == 0:
+            raw[int(row.at[0] // samples_per_step)][1] += 1
+        else:
+            raw[int(row.at[0] // samples_per_step - 1)][1] += 1
+            if row.at[0] // samples_per_step < len(raw):
+                raw[int(row.at[0] // samples_per_step)][1] += 1
+    return raw
+
+
+def chew_convert(data):
+    raw = []
+    for index, row in data.iterrows():
+        if row[1]==row[0]: continue
+        chewrate = row[2] / (row[1] - row[0])
+        for i in range(row[0], row[1]):
+            raw.append([i, chewrate])
+    return raw
+
+
+def time2sec(timeStr):
+    timeStr = timeStr.replace('[', '')
+    timeStr = timeStr.replace(']', '')
+    splitted = timeStr.split(':')
+    return (int(splitted[0]) * 3600 + int(splitted[1]) * 60 + int(splitted[2]))
+
+
+def makeDir(Path):
+    # curPath=os.getcwd()
+    # targetPath=curPath+os.path.sep+relativePath
+    if not os.path.exists(Path):
+        os.makedirs(Path)
+    else:
+        print('The Directory already exists！')
+
+
+if __name__ == '__main__':
+    main()

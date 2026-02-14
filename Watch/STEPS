@@ -1,0 +1,14 @@
+1. Run mergeAccelGyro.py to merge the accel and gyro files of the participants. Make any changes in Watch.Config file to ensure reading correct participants and writing to correct destination
+    -- Step 1 will produce an accel-gyro3.csv file that will reside in the same place as the original accel and gyro files.
+
+2. Run generateLabels.py to generate the labels for the data files
+    -- Step 2 will produce multiple lable files in the same location as input
+
+3. Run Start.py to generate the feature file
+    -- Step 3 will produce a feature file in the output destination +'\watch_Features\'(check Watch.Config)
+
+4. Run AddLabelsToFeatures.py to generate the _data.csv and _label.csv files
+    -- Step 4 will produce files that will reside in the correct folders
+
+5. Run Classify.py to generate classification outcome
+    -- will produce a prediction file in the output location
